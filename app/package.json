@@ -22,7 +22,7 @@
     ]
   },
   "dependencies": {
-    "expo": "^56.0.3",
+    "expo": "^58.1.1",
     "expo-asset": "56.0.13",
     "expo-audio": "~56.0.9",
     "expo-calendar": "~56.0.10",
